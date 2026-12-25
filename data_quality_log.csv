@@ -1,0 +1,8 @@
+step,rows_affected,rows_after
+0. Raw data,0,340249
+1. UTC timestamps converted to IST,102224,340249
+2. City spellings fixed,102359,340249
+3. Duplicate rows removed,3702,336547
+4. Test orders removed,900,335647
+5. Refund rows separated,10005,325642
+6. Cancelled orders removed,8661,316981
